@@ -1,6 +1,6 @@
-# Antigravity Pay - Personal Finance Management System (Expense Tracker)
+# Expense Tracker - Personal Finance Management System
 
-Antigravity Pay is a modern, production-quality Personal Finance Management System featuring a premium glassmorphic UI, rich interactive charts (Chart.js), dark/light mode toggles, multi-currency conversion, automated savings goal progress meters, recurring bill scheduling, CSV imports/exports, OCR receipt logs, and dynamic AI-powered heuristics insights.
+Expense Tracker is a modern, production-quality Personal Finance Management System featuring a premium glassmorphic UI, rich interactive charts (Chart.js), dark/light mode toggles, multi-currency conversion, automated savings goal progress meters, recurring bill scheduling, CSV imports/exports, OCR receipt logs, and dynamic AI-powered heuristics insights.
 
 ---
 
